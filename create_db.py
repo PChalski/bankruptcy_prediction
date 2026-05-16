@@ -1,9 +1,16 @@
 import pandas as pd
+from sqlalchemy import create_engine
 
-df = pd.read_csv('data/data.csv')
+from config import DB_CONFIG
+
+df = pd.read_csv("data/data.csv")
 df.columns = df.columns.str.strip()
 
-from sqlalchemy import create_engine
-engine = create_engine('postgresql://user:password@localhost:5432/bankruptcy')
+engine = create_engine(
+    f"postgresql://{DB_CONFIG['user']}:{DB_CONFIG['password']}@"
+    f"{DB_CONFIG['host']}:{DB_CONFIG['port']}/{DB_CONFIG['database']}"
+)
 
-df.to_sql('finances', engine, if_exists='replace', index=False)
+df.to_sql("finances", engine, if_exists="replace", index=False)
+
+print(f"Imported {len(df)} rows to 'finances' table")
