@@ -1,19 +1,61 @@
-pgdata/
-
-.env
-
+# Python
 __pycache__/
-*.pyc
-venv/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
 .DS_Store
 Thumbs.db
+
+# ML/AI specific
+*.pkl
+*.pickle
+*.model
+*.h5
+*.pb
 
 # MLflow
 mlflow.db
 mlartifacts/
 
-# Models (generated)
-models/*.pkl
+# Project specific - generated files
 models/results.json
-models/feature_importance.png
+models/*.png
+models/*.csv
+models/__pycache__/
+
+# Data
+data/*.csv
+
+# Environment
+.env
+.env.local
