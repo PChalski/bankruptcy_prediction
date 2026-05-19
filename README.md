@@ -2,6 +2,8 @@
 
 ML project predicting company bankruptcy using financial ratios. Compares XGBoost, Random Forest, and Logistic Regression against Altman Z-Score baseline.
 
+Dataset source : https://www.kaggle.com/datasets/fedesoriano/company-bankruptcy-prediction
+
 ## Quick Start
 
 ```bash
