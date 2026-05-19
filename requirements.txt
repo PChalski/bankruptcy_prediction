@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+sqlalchemy
+psycopg2-binary
+mlflow
+matplotlib
+seaborn

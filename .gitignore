@@ -1,0 +1,19 @@
+pgdata/
+
+.env
+
+__pycache__/
+*.pyc
+venv/
+
+.DS_Store
+Thumbs.db
+
+# MLflow
+mlflow.db
+mlartifacts/
+
+# Models (generated)
+models/*.pkl
+models/results.json
+models/feature_importance.png
